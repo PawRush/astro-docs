@@ -40,3 +40,8 @@ sandbox.config.json
 .cache
 **/_fonts/brand/
 .textlintcache
+
+# Playwright
+/test-results/
+/playwright-report/
+/playwright/.cache/
